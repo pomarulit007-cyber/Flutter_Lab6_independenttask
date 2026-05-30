@@ -10,7 +10,7 @@ class StudentNameWidget extends StatelessWidget {
         Icon(
           Icons.person,
           size: 60,
-          color: Colors.purple.sh700,
+          color: Colors.purple
         ),
         const SizedBox(height: 12),
         Text(
